@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Product</title>
+</head>
+<body>
+<form method="post" action="/update-product-process/<%= mydata._id%>">
+    Product Name : <input type="text" value="<%= mydata.pname %>" name="txt1" placeholder="Enter Name" required />
+    Product Details : <input type="text" value="<%= mydata.pdetails %>" name="txt2" placeholder="Enter Details" required />
+    Product Price : <input type="number" value="<%= mydata.pprice %>" name="txt3" placeholder="Enter Proce" required />
+    <input type="submit"/>
+</form>
+</body>
+</html>
